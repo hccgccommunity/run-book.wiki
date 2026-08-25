@@ -1,6 +1,4 @@
-from pathlib import Path
-
-html = r'''<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
@@ -1531,9 +1529,3 @@ Confirmation Message:
 </footer>
 </body>
 </html>
-'''
-
-path = Path("/mnt/data/HCCGC_Website_Support_Operations_Guide.html")
-path.write_text(html, encoding="utf-8")
-print(f"Created: {path}")
-print(f"Size: {path.stat().st_size:,} bytes")
